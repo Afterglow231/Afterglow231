@@ -10,4 +10,4 @@ My research focuses on **Machine Learning Systems**, with an emphasis on memory-
 - **[OSDI '26] Nixie**: Efficient, Transparent Temporal Multiplexing for Consumer GPUs — [[Paper]](https://www.usenix.org/system/files/osdi26-xu-yechen.pdf) [[Code]](https://github.com/XOR-op/Nixie)
 
 #### Contact
-- Email: `yifei.wang4@duke.edu`
+- Email: `yifei.wang4[at]duke.edu`
